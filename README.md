@@ -7,7 +7,8 @@
 
 **One hosted MCP server for Korean (KRX / DART), US (SEC EDGAR), and Japanese (TSE / EDINET) equity filings, insider trades, ETF flows, Taiwan/Asia supply chain, and G7 macro intelligence.**
 
-- **Remote MCP Endpoint (Streamable HTTP):** `https://agent.goinsider.kr/mcp`
+- **Remote MCP Endpoint (Free Trial / API Key / x402):** `https://agent.goinsider.kr/mcp`
+- **Remote MCP Endpoint (OAuth 2.1 for Claude & ChatGPT):** `https://agent.goinsider.kr/mcp/oauth`
 - **Glama Registry (Grade A):** https://glama.ai/mcp/connectors/kr.goinsider/goinsider
 - **x402scan Explorer (12 Paid Endpoints):** https://www.x402scan.com/server/a8d24522-9f58-4873-9e9d-7b9e71631c2c
 - **Developer Docs:** https://goinsider.kr/developers/agent
@@ -42,12 +43,13 @@ Paste any of these straight into Claude, ChatGPT, or Cursor after connecting `ht
 
 ## 30-Second Quick Start
 
-### 1. Claude.ai Web / Mobile & ChatGPT Custom Connector (No Headers Needed)
+### 1. Claude.ai Web / Mobile & ChatGPT Connectors
 
-In **Claude.ai** (*Settings → Connectors → Add custom connector*) or **ChatGPT** (*Custom MCP Server*), set **Authentication: None** and paste:
+- **Option A — OAuth 2.1 (Recommended for Claude & ChatGPT):** add `https://agent.goinsider.kr/mcp/oauth` and sign in with your GoInsider account (Email, Google, or Naver). Signed-in Free accounts get **3 calls/day per account**; **Pro accounts** automatically unlock **300 calls/day** with zero API key setup.
+- **Option B — Custom Connector (No Login / API Key URL):** set **Authentication: None** and paste:
 
 ```text
-# Free trial (3 calls/day across all paid data tools + unlimited free tools)
+# Free trial (3 calls/day per IP across all paid data tools + unlimited free tools)
 https://agent.goinsider.kr/mcp
 
 # GoInsider Pro subscriber (300 calls/day — keep URL private)
