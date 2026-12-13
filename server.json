@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.goinsider/goinsider",
+  "title": "GoInsider — KR/US/JP Equity & Insider Intelligence",
+  "description": "Korean, US, and Japanese equity disclosures, insider trades, supply chain, and macro data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://goinsider.kr/developers/agent",
+  "icons": [
+    {
+      "src": "https://goinsider.kr/android-icon-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/go-insider/goinsider-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agent.goinsider.kr/mcp",
+      "headers": [
+        {
+          "name": "X-API-Key",
+          "description": "Optional GoInsider Pro API key (gi_live_...). Leave blank for free tools or x402 USDC pay-per-call.",
+          "isRequired": false,
+          "isSecret": true,
+          "placeholder": "gi_live_..."
+        }
+      ]
+    }
+  ]
+}
