@@ -10,7 +10,7 @@
 - **Remote MCP Endpoint (Free Trial / API Key / x402):** `https://agent.goinsider.kr/mcp` (**23 tools**: 3 free + 19 paid data + `credits.topup`)
 - **Remote MCP Endpoint (OAuth 2.1 for Claude, ChatGPT, Gemini CLI & Antigravity):** `https://agent.goinsider.kr/mcp/oauth` (**22 read-only tools**: 3 free + 19 paid data)
 - **Glama Registry (Grade A):** https://glama.ai/mcp/connectors/kr.goinsider/goinsider
-- **x402scan Explorer (20 Paid Endpoints):** https://www.x402scan.com/server/a8d24522-9f58-4873-9e9d-7b9e71631c2c
+- **x402scan Explorer:** https://www.x402scan.com/server/a8d24522-9f58-4873-9e9d-7b9e71631c2c
 - **Developer Docs:** https://goinsider.kr/developers/agent
 - **Pro API Keys (300 calls/day):** https://goinsider.kr/my/membership
 - **Privacy Policy:** https://goinsider.kr/privacy
@@ -21,7 +21,7 @@
 
 ## 5 Copy-Paste Prompts to Try Right Now
 
-Each prompt below fits inside the **3 calls/day free trial** (1–2 paid calls per prompt):
+Each prompt below fits inside the **3 calls/day free trial** (1 paid call per prompt):
 
 1. **One-Shot Company Briefing (1 Paid Call)**
    > *"Run `company.briefing` on Samsung Electronics (`005930`, KR) to summarize recent disclosures, insider activity, ETF holders, supply chain, risks, and revenue geography."*
@@ -93,7 +93,7 @@ Install the bundled plugin (includes `mcp_config.json`, `rules/AGENTS.md` guardr
 agy plugin install https://github.com/go-insider/goinsider-mcp
 ```
 
-Or add `https://agent.goinsider.kr/mcp/oauth` directly under **Plugins → Installed → MCP Servers → Add (+) → + Custom** in the Antigravity App (OAuth 2.1 automatic discovery).
+Or add `https://agent.goinsider.kr/mcp/oauth` directly under **Plugins → Installed → MCP Servers → Add (+) → + Custom** in the Antigravity App (**Software Engineering** layout), then click **Authenticate** to complete OAuth 2.1 browser sign-in.
 
 ### 6. Autonomous Agents (x402 v2 USDC on Base Mainnet)
 
@@ -132,7 +132,7 @@ No signup or API key required. Call any paid tool via MCP (`_meta["x402/payment"
 | `counterparty.check` | `POST /v1/counterparty/check` | Cross-border counterparty & supplier KYB dossier (registries, 5-country sanctions/export controls, enforcement, safety recalls, CISA KEV, 8-country procurement, revenue geography, trade-graph counts, KR NPS headcount). |
 | `supplychain.taiwan_revenue` | `POST /v1/supplychain/taiwan-revenue` | Taiwan TWSE/TPEx monthly tech revenue, 6-sector momentum, margins, dividends, insider transfers, and Korea customs exports. |
 | `supplychain.nowcast` | `POST /v1/supplychain/nowcast` | East Asia supply-chain earnings nowcast: links Taiwan TWSE/TPEx supplier monthly QTD revenue acceleration and Korea customs exports to KR/US/JP/TW companies via filing trade graphs; core metrics use filing-backed links only, curated proxies appear separately in `bellwether_reference` (`reference_only` when no filing-backed link exists). |
-| `bio.loe_landscape` | `POST /v1/bio/loe-landscape` | Bio patent-cliff `$`-at-risk by company or ingredient (FDA Orange/Purple Book + KR MFDS LOE × CMS Medicare Part D spending) and biosimilar/generic challenger landscape. |
+| `bio.loe_landscape` | `POST /v1/bio/loe-landscape` | Bio patent-cliff `$`-at-risk by company or ingredient (FDA Orange/Purple Book + KR MFDS LOE × CMS Medicare Part D & Part B spending) and biosimilar/generic challenger landscape. |
 | `pharma.patent_cliff` | `POST /v1/pharma/patent-cliff` | Drug-level patent & exclusivity cliff screening cross-joined with U.S. CMS Medicare Part D & Part B annual spending, biosimilar counts, rival pipelines, active FDA/EMA shortages, and KR MFDS patent registry totals. |
 | `governance.profile` | `POST /v1/governance/profile` | KR/US/JP executive pay (DEF 14A / DART), AGM proxy votes (EDINET / N-PX), board/auditor fees, subsidiaries, and UK Companies House corporate PSC links. |
 | `governance.red_flags` | `POST /v1/governance/red-flags` | KR/US/JP/TW cross-dataset governance & capital stress divergence audit (pay-vs-perf, proxy dissent vs 13F exits, buyback vs insider sell plans, pledge/CB/FTD overhang, KR NPS headcount, short-term debt, KFTC affiliate leverage, Form D). |

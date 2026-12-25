@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.goinsider/goinsider",
   "title": "GoInsider — KR/US/JP/TW Equity & Insider Intelligence",
-  "description": "KR, US, JP, and TW equity disclosures, insider trades, supply chain, and macro data.",
-  "version": "1.1.0",
+  "description": "KR/US/JP/TW filings, insider overhang, KYB checks, pharma LOE, supply chain, and macro data.",
+  "version": "1.4.0",
   "websiteUrl": "https://goinsider.kr/developers/agent",
   "icons": [
     {

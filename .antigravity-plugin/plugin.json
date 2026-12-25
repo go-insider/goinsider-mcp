@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "goinsider",
   "displayName": "GoInsider",
-  "version": "1.1.0",
+  "version": "1.4.0",
   "description": "Filing-backed KR (DART), US (SEC EDGAR), JP (EDINET), and TW (TWSE/TPEx) equity intelligence: disclosures, insider trades, ETF flows, supply chain, and macro.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
