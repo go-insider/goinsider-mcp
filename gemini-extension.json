@@ -1,0 +1,11 @@
+{
+  "name": "goinsider",
+  "version": "1.1.0",
+  "description": "KR (DART), US (SEC EDGAR), JP (EDINET), and TW (TWSE/TPEx) equity disclosures, insider trades, ETF flows, supply chain, and macro intelligence via GoInsider MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "goinsider": {
+      "httpUrl": "https://agent.goinsider.kr/mcp/oauth"
+    }
+  }
+}

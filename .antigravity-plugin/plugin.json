@@ -1,0 +1,38 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "goinsider",
+  "displayName": "GoInsider",
+  "version": "1.1.0",
+  "description": "Filing-backed KR (DART), US (SEC EDGAR), JP (EDINET), and TW (TWSE/TPEx) equity intelligence: disclosures, insider trades, ETF flows, supply chain, and macro.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Pull a GoInsider briefing on Samsung Electronics (005930, KR) covering recent disclosures, insider trades, ETF holders, and revenue geography",
+    "Screen KR, US, JP, and TW equities with 2+ overlapping filing signals over the last 14 days using GoInsider",
+    "Run a GoInsider deep X-ray on my portfolio (005930, NVDA, 7203, 2330) to surface supply-chain bottlenecks and indirect contagion risks"
+  ],
+  "author": {
+    "name": "GoInsider",
+    "email": "help@goinsider.kr",
+    "url": "https://goinsider.kr"
+  },
+  "homepage": "https://goinsider.kr/developers/agent",
+  "repository": "https://github.com/go-insider/goinsider-mcp",
+  "license": "MIT",
+  "keywords": [
+    "goinsider",
+    "finance",
+    "stocks",
+    "equities",
+    "insider-trading",
+    "disclosures",
+    "dart",
+    "sec-edgar",
+    "edinet",
+    "twse",
+    "etf",
+    "supply-chain",
+    "governance",
+    "macro",
+    "mcp"
+  ]
+}

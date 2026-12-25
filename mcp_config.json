@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "goinsider": {
+      "serverUrl": "https://agent.goinsider.kr/mcp/oauth"
+    }
+  }
+}
